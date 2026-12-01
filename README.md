@@ -10,6 +10,12 @@ The project implements and compares three different deep learning approaches:
 
 After training and evaluation, **ResNet18 achieved the best overall performance** and was selected as the final model.
 
+## 🌐 Live Demo
+
+Try the trained model online — upload a traffic-sign photo and get the prediction instantly:
+
+**https://chpjgvd9vcvaagb7gvzkg8.streamlit.app/**
+
 ---
 
 ## 🎯 Project Goal
